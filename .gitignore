@@ -20,6 +20,9 @@ android/app/src/main/assets/capacitor.plugins.json
 keystore.properties
 android/keystore.properties
 
+# Local notes & chat logs
+log.md
+
 # OS / Editor
 .DS_Store
 Thumbs.db
