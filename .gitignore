@@ -12,11 +12,13 @@ android/app/src/main/assets/public/
 android/app/src/main/assets/capacitor.config.json
 android/app/src/main/assets/capacitor.plugins.json
 
-# Compiled APKs / Keystores (never commit signing keys or binaries)
+# Compiled APKs / Keystores / Signing secrets (never commit signing keys or binaries)
 *.apk
 *.aab
 *.jks
 *.keystore
+keystore.properties
+android/keystore.properties
 
 # OS / Editor
 .DS_Store
