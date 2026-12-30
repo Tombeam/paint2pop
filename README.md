@@ -1,6 +1,9 @@
 # Paint-to-Pop
 
-A lightweight, **100% offline** Android tablet pre-CAD game built for a 6-year-old using HTML5, CSS, vanilla ES-module JavaScript, locally bundled **Three.js + STLExporter**, **Vite**, and **Capacitor**.
+A lightweight, **100% offline** Android tablet pre-CAD game built for kids using HTML5, CSS, vanilla ES-module JavaScript, locally bundled **Three.js + STLExporter**, **Vite**, and **Capacitor**.
+
+- **Download Latest Android APK:** [GitHub Releases (`Paint-to-Pop-v1.0.0.apk`)](https://github.com/Tombeam/paint2pop/releases/latest)
+- **Privacy Policy:** https://tombeam.github.io/paint-to-pop-privacy/
 
 ## 5 Progressive Pre-Lessons
 1. **Paint**: Smooth single-finger painting on a chunky 24×24 grid with 1×1 / 2×2 brush, eraser, 6 bright color swatches, undo, and clear.
