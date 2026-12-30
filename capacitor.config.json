@@ -1,0 +1,17 @@
+{
+  "appId": "com.tomthetech.paint2pop",
+  "appName": "Paint-to-Pop",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FFF8E7",
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": false
+    }
+  }
+}

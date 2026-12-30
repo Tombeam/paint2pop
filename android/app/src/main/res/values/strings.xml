@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Paint-to-Pop</string>
+    <string name="title_activity_main">Paint-to-Pop</string>
+    <string name="package_name">com.tomthetech.paint2pop</string>
+    <string name="custom_url_scheme">com.tomthetech.paint2pop</string>
+</resources>
